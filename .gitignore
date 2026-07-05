@@ -1,0 +1,11 @@
+target/
+
+data/
+
+.idea/
+*.iml
+
+.mvn/wrapper/maven-wrapper.jar
+
+HELP.md
+
