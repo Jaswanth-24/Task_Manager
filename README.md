@@ -6,7 +6,7 @@ This guide walks through everything from cloning the repo to calling the API. Fo
 
 ## Prerequisites
 
-- Java 21+
+- Java 17+
 - No need to install Maven — the project includes the Maven wrapper (`./mvnw`)
 
 ## Step 1 — Clone the repo
